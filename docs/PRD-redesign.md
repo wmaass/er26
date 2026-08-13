@@ -133,7 +133,6 @@ Embedding similarity (sentence-transformers) is retained as a diagnostic column 
 
 ### Phase 5: Documentation & Cleanup
 - [ ] Update `docs/repo-index.md` for new task types and scripts
-- [ ] Update `CLAUDE.md` to remove "Active Redesign" flag once complete
 - [ ] Update `README.md` with new task descriptions and workflow
 - [ ] Create annotation protocol document for rubric scoring
 - [ ] Archive old semi-formal data (Wikipedia extraction)
